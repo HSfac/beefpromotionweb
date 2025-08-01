@@ -175,7 +175,7 @@ export default function Home() {
           backgroundSize: 'cover',
           backgroundPosition: 'center center',
           backgroundRepeat: 'no-repeat',
-          backgroundAttachment: window.innerWidth > 768 ? 'fixed' : 'scroll'
+          backgroundAttachment: typeof window !== 'undefined' && window.innerWidth > 768 ? 'fixed' : 'scroll'
         }}
       >
         {/* 배경 패턴 */}
